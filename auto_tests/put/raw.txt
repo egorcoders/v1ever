@@ -1,0 +1,1 @@
+curl -i -X PUT 'http://194.87.126.16/student/ID' -H 'Content-Type: application/json' -d '{"name":"QA Updated 001","email":"updated001@example.com","gender":"female","status":0}'

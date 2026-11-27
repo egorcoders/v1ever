@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+/.idea/v1ever.iml
+/allure-results/
+/.idea/modules.xml
+/.idea/vcs.xml
+/.idea/.gitignore
+/.idea/inspectionProfiles/profiles_settings.xml

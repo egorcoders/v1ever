@@ -1,0 +1,5 @@
+description;method;path;body;headers;expected_code;status;id;expected_status
+Обновить четыре поля своего студента;PUT;/student/{student_id};"{""name"":""QA updated {unique}"",""email"":""updated.{unique}@example.com"",""gender"":""female"",""status"":0}";"{""Content-Type"":""application/json""}";200;;PUT-001;1
+Обновить своего студента с email без @;PUT;/student/{student_id};"{""name"":""QA updated {unique}"",""email"":""qa-{unique}"",""gender"":""male"",""status"":1}";"{""Content-Type"":""application/json""}";200;exploratory;PUT-022;1
+Обновить отсутствующего студента с ID 0;PUT;/student/0;"{""name"":""QA updated {unique}"",""email"":""updated.{unique}@example.com"",""gender"":""female"",""status"":0}";"{""Content-Type"":""application/json""}";200;;PUT-079;0
+Обновить студента по ID из букв;PUT;/student/abc;"{""name"":""QA updated {unique}"",""email"":""updated.{unique}@example.com"",""gender"":""female"",""status"":0}";"{""Content-Type"":""application/json""}";404;;PUT-082;

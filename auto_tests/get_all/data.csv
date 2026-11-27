@@ -1,0 +1,4 @@
+description;method;path;body;headers;expected_code;status;id;expected_status
+Получить список студентов;GET;/student;;;200;;GET-ALL-001;1
+Отправить неподдерживаемый метод PATCH;PATCH;/student;;;405;;GET-ALL-002;
+Запросить неверный эндпоинт;GET;/students;;;404;;GET-ALL-003;

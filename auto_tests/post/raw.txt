@@ -1,0 +1,1 @@
+curl -i -X POST 'http://194.87.126.16/student' -H 'Content-Type: application/json' -d '{"name":"QA Manual 001","email":"qa001@example.com","phone_no":"+79990000001","gender":"male","status":1}'

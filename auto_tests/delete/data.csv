@@ -1,0 +1,5 @@
+description;method;path;body;headers;expected_code;status;id;expected_status
+Удалить созданного тестом студента;DELETE;/student/{student_id};;;200;;DELETE-001;1
+Удалить отсутствующего студента с ID 99999;DELETE;/student/99999;;;200;exploratory;DELETE-004;1
+Удалить студента по ID из букв;DELETE;/student/abc;;;404;;DELETE-007;
+Удалить студента по ID больше int64;DELETE;/student/9223372036854775808;;;200;exploratory;DELETE-015;1

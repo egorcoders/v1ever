@@ -1,0 +1,6 @@
+description;method;path;body;headers;expected_code;status;id;expected_status
+Получить студента по существующему ID;GET;/student/{student_id};;;200;;GET-ONE-001;1
+Запросить ID 0;GET;/student/0;;;200;;GET-ONE-004;0
+Запросить отрицательный ID;GET;/student/-1;;;404;;GET-ONE-005;
+Запросить ID из букв;GET;/student/abc;;;404;;GET-ONE-007;
+Запросить ID больше int64;GET;/student/9223372036854775808;;;200;;GET-ONE-015;0

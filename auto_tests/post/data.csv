@@ -1,0 +1,6 @@
+description;method;path;body;headers;expected_code;status;id;expected_status
+Создать студента с корректными данными;POST;/student;"{""name"":""QA {unique}"",""email"":""qa.{unique}@example.com"",""phone_no"":""{phone}"",""gender"":""male"",""status"":1}";"{""Content-Type"":""application/json""}";200;;POST-001;1
+Создать студента с email без @;POST;/student;"{""name"":""QA {unique}"",""email"":""qa-{unique}"",""phone_no"":""{phone}"",""gender"":""male"",""status"":1}";"{""Content-Type"":""application/json""}";200;;POST-022;1
+Создать студента с буквами в телефоне;POST;/student;"{""name"":""QA {unique}"",""email"":""qa.{unique}@example.com"",""phone_no"":""phone-{unique}"",""gender"":""male"",""status"":1}";"{""Content-Type"":""application/json""}";200;;POST-040;1
+Отправить пустой JSON;POST;/student;{};"{""Content-Type"":""application/json""}";200;;POST-058;0
+Отправить POST без Content-Type;POST;/student;"{""name"":""QA {unique}"",""email"":""qa.{unique}@example.com"",""phone_no"":""{phone}"",""gender"":""male"",""status"":1}";;415;;POST-070;
